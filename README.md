@@ -1,1 +1,1 @@
-"# Projeto Centro de Formaá∆o" 
+"# Projeto Centro de Forma√ß√£o" 
